@@ -1,85 +1,85 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "list": [
     {
       "rep": "elementalsouls/Claude-BugHunter",
       "lang": "Python",
-      "today": "1,608"
+      "today": "1,367"
     },
     {
       "rep": "obra/superpowers",
       "lang": "Shell",
-      "today": "922"
+      "today": "819"
     },
     {
       "rep": "HKUDS/CLI-Anything",
       "lang": "Python",
-      "today": "666"
+      "today": "561"
     },
     {
       "rep": "jingyaogong/minimind",
       "lang": "Python",
-      "today": "660"
+      "today": "395"
     },
     {
       "rep": "cursor/plugins",
       "lang": "TypeScript",
-      "today": "243"
+      "today": "215"
     },
     {
       "rep": "firecrawl/firecrawl",
       "lang": "TypeScript",
-      "today": "822"
+      "today": "717"
     },
     {
       "rep": "nginx/nginx",
       "lang": "C",
-      "today": "146"
+      "today": "135"
     },
     {
       "rep": "openvinotoolkit/openvino",
       "lang": "C++",
-      "today": "151"
+      "today": "113"
     },
     {
       "rep": "cathrynlavery/diagram-design",
       "lang": "HTML",
-      "today": "725"
+      "today": "495"
     },
     {
       "rep": "mvanhorn/last30days-skill",
       "lang": "Python",
-      "today": "675"
+      "today": "513"
     },
     {
       "rep": "google-labs-code/stitch-skills",
       "lang": "TypeScript",
-      "today": "311"
+      "today": "293"
     },
     {
       "rep": "mjmirza/app-store-compliance",
       "lang": "Shell",
-      "today": "530"
+      "today": "908"
     },
     {
       "rep": "Tracer-Cloud/opensre",
       "lang": "Python",
-      "today": "328"
+      "today": "272"
     },
     {
       "rep": "toeverything/AFFiNE",
       "lang": "TypeScript",
-      "today": "474"
+      "today": "498"
     },
     {
       "rep": "XiaoYouChR/Ghost-Downloader-3",
       "lang": "Python",
-      "today": "836"
+      "today": "654"
     },
     {
       "rep": "zhouxiaoka/autoclip",
       "lang": "Python",
-      "today": "718"
+      "today": "513"
     }
   ]
 }
