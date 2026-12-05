@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-05",
+  "list": [
+    {
+      "rep": "mattpocock/skills",
+      "lang": "Shell",
+      "today": "694"
+    },
+    {
+      "rep": "bitcoin/bitcoin",
+      "lang": "C++",
+      "today": "49"
+    },
+    {
+      "rep": "thesysdev/openui",
+      "lang": "TypeScript",
+      "today": "231"
+    },
+    {
+      "rep": "andrewyng/openworker",
+      "lang": "Python",
+      "today": "297"
+    },
+    {
+      "rep": "Universidade-Livre/ciencia-da-computacao",
+      "lang": "",
+      "today": "59"
+    },
+    {
+      "rep": "ravindu644/Droidspaces-OSS",
+      "lang": "Kotlin",
+      "today": "135"
+    },
+    {
+      "rep": "BitterSecurity/Decepticon",
+      "lang": "Python",
+      "today": "28"
+    },
+    {
+      "rep": "Infisical/infisical",
+      "lang": "TypeScript",
+      "today": "66"
+    },
+    {
+      "rep": "cursor/plugins",
+      "lang": "TypeScript",
+      "today": "279"
+    },
+    {
+      "rep": "ChromeDevTools/chrome-devtools-mcp",
+      "lang": "TypeScript",
+      "today": "158"
+    },
+    {
+      "rep": "TauricResearch/TradingAgents",
+      "lang": "TypeScript",
+      "today": "215"
+    }
+  ]
+}
