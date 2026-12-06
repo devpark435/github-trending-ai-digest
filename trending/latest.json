@@ -1,60 +1,75 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "list": [
+    {
+      "rep": "Infisical/infisical",
+      "lang": "TypeScript",
+      "today": "499"
+    },
+    {
+      "rep": "jundot/omlx",
+      "lang": "Python",
+      "today": "81"
+    },
+    {
+      "rep": "unslothai/unsloth",
+      "lang": "Python",
+      "today": "181"
+    },
     {
       "rep": "mattpocock/skills",
       "lang": "Shell",
-      "today": "694"
+      "today": "1,125"
     },
     {
       "rep": "bitcoin/bitcoin",
       "lang": "C++",
-      "today": "49"
+      "today": "307"
     },
     {
-      "rep": "thesysdev/openui",
-      "lang": "TypeScript",
-      "today": "231"
+      "rep": "Niko1221/Strata",
+      "lang": "C++",
+      "today": "804"
     },
     {
-      "rep": "andrewyng/openworker",
-      "lang": "Python",
-      "today": "297"
-    },
-    {
-      "rep": "Universidade-Livre/ciencia-da-computacao",
-      "lang": "",
-      "today": "59"
-    },
-    {
-      "rep": "ravindu644/Droidspaces-OSS",
-      "lang": "Kotlin",
-      "today": "135"
-    },
-    {
-      "rep": "BitterSecurity/Decepticon",
-      "lang": "Python",
-      "today": "28"
-    },
-    {
-      "rep": "Infisical/infisical",
-      "lang": "TypeScript",
-      "today": "66"
+      "rep": "ggml-org/llama.cpp",
+      "lang": "C++",
+      "today": "173"
     },
     {
       "rep": "cursor/plugins",
       "lang": "TypeScript",
-      "today": "279"
+      "today": "274"
+    },
+    {
+      "rep": "thesysdev/openui",
+      "lang": "TypeScript",
+      "today": "964"
+    },
+    {
+      "rep": "Alishahryar1/free-claude-code",
+      "lang": "Python",
+      "today": "397"
+    },
+    {
+      "rep": "figma/mcp-server-guide",
+      "lang": "Python",
+      "today": "14"
     },
     {
       "rep": "ChromeDevTools/chrome-devtools-mcp",
       "lang": "TypeScript",
-      "today": "158"
+      "today": "345"
     },
     {
-      "rep": "TauricResearch/TradingAgents",
+      "rep": "VoltAgent/awesome-design-md",
+      "lang": "",
+      "today": "1,600"
+    },
+    {
+      "rep": "ArnasDon/wacrm",
       "lang": "TypeScript",
-      "today": "215"
+      "today": "167"
     }
   ]
 }

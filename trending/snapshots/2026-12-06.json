@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-06",
+  "list": [
+    {
+      "rep": "Infisical/infisical",
+      "lang": "TypeScript",
+      "today": "499"
+    },
+    {
+      "rep": "jundot/omlx",
+      "lang": "Python",
+      "today": "81"
+    },
+    {
+      "rep": "unslothai/unsloth",
+      "lang": "Python",
+      "today": "181"
+    },
+    {
+      "rep": "mattpocock/skills",
+      "lang": "Shell",
+      "today": "1,125"
+    },
+    {
+      "rep": "bitcoin/bitcoin",
+      "lang": "C++",
+      "today": "307"
+    },
+    {
+      "rep": "Niko1221/Strata",
+      "lang": "C++",
+      "today": "804"
+    },
+    {
+      "rep": "ggml-org/llama.cpp",
+      "lang": "C++",
+      "today": "173"
+    },
+    {
+      "rep": "cursor/plugins",
+      "lang": "TypeScript",
+      "today": "274"
+    },
+    {
+      "rep": "thesysdev/openui",
+      "lang": "TypeScript",
+      "today": "964"
+    },
+    {
+      "rep": "Alishahryar1/free-claude-code",
+      "lang": "Python",
+      "today": "397"
+    },
+    {
+      "rep": "figma/mcp-server-guide",
+      "lang": "Python",
+      "today": "14"
+    },
+    {
+      "rep": "ChromeDevTools/chrome-devtools-mcp",
+      "lang": "TypeScript",
+      "today": "345"
+    },
+    {
+      "rep": "VoltAgent/awesome-design-md",
+      "lang": "",
+      "today": "1,600"
+    },
+    {
+      "rep": "ArnasDon/wacrm",
+      "lang": "TypeScript",
+      "today": "167"
+    }
+  ]
+}
