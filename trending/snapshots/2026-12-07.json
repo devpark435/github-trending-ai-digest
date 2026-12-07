@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-07",
+  "list": [
+    {
+      "rep": "Niko1221/Strata",
+      "lang": "C++",
+      "today": "1,170"
+    },
+    {
+      "rep": "bitcoin/bitcoin",
+      "lang": "C++",
+      "today": "276"
+    },
+    {
+      "rep": "andrewyng/openworker",
+      "lang": "Python",
+      "today": "427"
+    },
+    {
+      "rep": "jundot/omlx",
+      "lang": "Python",
+      "today": "306"
+    },
+    {
+      "rep": "jesdga95/basalt",
+      "lang": "C++",
+      "today": "304"
+    },
+    {
+      "rep": "Infisical/infisical",
+      "lang": "TypeScript",
+      "today": "702"
+    },
+    {
+      "rep": "ChromeDevTools/chrome-devtools-mcp",
+      "lang": "TypeScript",
+      "today": "405"
+    },
+    {
+      "rep": "RinDig/icm-architect",
+      "lang": "Python",
+      "today": "2,723"
+    },
+    {
+      "rep": "unslothai/unsloth",
+      "lang": "Python",
+      "today": "476"
+    },
+    {
+      "rep": "thesysdev/openui",
+      "lang": "TypeScript",
+      "today": "1,056"
+    },
+    {
+      "rep": "ArnasDon/wacrm",
+      "lang": "TypeScript",
+      "today": "357"
+    },
+    {
+      "rep": "BitterSecurity/Decepticon",
+      "lang": "Python",
+      "today": "73"
+    }
+  ]
+}

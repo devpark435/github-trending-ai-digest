@@ -1,75 +1,65 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "list": [
     {
-      "rep": "Infisical/infisical",
-      "lang": "TypeScript",
-      "today": "499"
-    },
-    {
-      "rep": "jundot/omlx",
-      "lang": "Python",
-      "today": "81"
-    },
-    {
-      "rep": "unslothai/unsloth",
-      "lang": "Python",
-      "today": "181"
-    },
-    {
-      "rep": "mattpocock/skills",
-      "lang": "Shell",
-      "today": "1,125"
+      "rep": "Niko1221/Strata",
+      "lang": "C++",
+      "today": "1,170"
     },
     {
       "rep": "bitcoin/bitcoin",
       "lang": "C++",
-      "today": "307"
+      "today": "276"
     },
     {
-      "rep": "Niko1221/Strata",
-      "lang": "C++",
-      "today": "804"
-    },
-    {
-      "rep": "ggml-org/llama.cpp",
-      "lang": "C++",
-      "today": "173"
-    },
-    {
-      "rep": "cursor/plugins",
-      "lang": "TypeScript",
-      "today": "274"
-    },
-    {
-      "rep": "thesysdev/openui",
-      "lang": "TypeScript",
-      "today": "964"
-    },
-    {
-      "rep": "Alishahryar1/free-claude-code",
+      "rep": "andrewyng/openworker",
       "lang": "Python",
-      "today": "397"
+      "today": "427"
     },
     {
-      "rep": "figma/mcp-server-guide",
+      "rep": "jundot/omlx",
       "lang": "Python",
-      "today": "14"
+      "today": "306"
+    },
+    {
+      "rep": "jesdga95/basalt",
+      "lang": "C++",
+      "today": "304"
+    },
+    {
+      "rep": "Infisical/infisical",
+      "lang": "TypeScript",
+      "today": "702"
     },
     {
       "rep": "ChromeDevTools/chrome-devtools-mcp",
       "lang": "TypeScript",
-      "today": "345"
+      "today": "405"
     },
     {
-      "rep": "VoltAgent/awesome-design-md",
-      "lang": "",
-      "today": "1,600"
+      "rep": "RinDig/icm-architect",
+      "lang": "Python",
+      "today": "2,723"
+    },
+    {
+      "rep": "unslothai/unsloth",
+      "lang": "Python",
+      "today": "476"
+    },
+    {
+      "rep": "thesysdev/openui",
+      "lang": "TypeScript",
+      "today": "1,056"
     },
     {
       "rep": "ArnasDon/wacrm",
       "lang": "TypeScript",
-      "today": "167"
+      "today": "357"
+    },
+    {
+      "rep": "BitterSecurity/Decepticon",
+      "lang": "Python",
+      "today": "73"
     }
   ]
 }
