@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-08",
+  "list": [
+    {
+      "rep": "RinDig/icm-architect",
+      "lang": "Python",
+      "today": "1,293"
+    },
+    {
+      "rep": "Niko1221/Strata",
+      "lang": "C++",
+      "today": "2,852"
+    },
+    {
+      "rep": "bitcoin/bitcoin",
+      "lang": "C++",
+      "today": "573"
+    },
+    {
+      "rep": "thesysdev/openui",
+      "lang": "TypeScript",
+      "today": "1,306"
+    },
+    {
+      "rep": "Infisical/infisical",
+      "lang": "TypeScript",
+      "today": "582"
+    },
+    {
+      "rep": "jesdga95/basalt",
+      "lang": "C++",
+      "today": "523"
+    },
+    {
+      "rep": "magnitudedev/magnitude",
+      "lang": "Rust",
+      "today": "1,026"
+    },
+    {
+      "rep": "unslothai/unsloth",
+      "lang": "Python",
+      "today": "483"
+    },
+    {
+      "rep": "jundot/omlx",
+      "lang": "Python",
+      "today": "305"
+    },
+    {
+      "rep": "lukasz-madon/awesome-remote-job",
+      "lang": "",
+      "today": "1,780"
+    },
+    {
+      "rep": "flectar/mail",
+      "lang": "Rust",
+      "today": "270"
+    },
+    {
+      "rep": "jackwener/OpenCLI",
+      "lang": "JavaScript",
+      "today": "124"
+    },
+    {
+      "rep": "ChromeDevTools/chrome-devtools-mcp",
+      "lang": "TypeScript",
+      "today": "432"
+    },
+    {
+      "rep": "avelino/awesome-go",
+      "lang": "Go",
+      "today": "219"
+    },
+    {
+      "rep": "tt-a1i/archify",
+      "lang": "JavaScript",
+      "today": "712"
+    },
+    {
+      "rep": "BitterSecurity/Decepticon",
+      "lang": "Python",
+      "today": "684"
+    }
+  ]
+}
