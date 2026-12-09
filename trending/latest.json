@@ -1,85 +1,110 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "list": [
+    {
+      "rep": "ChromeDevTools/chrome-devtools-mcp",
+      "lang": "TypeScript",
+      "today": "398"
+    },
+    {
+      "rep": "helm/helm",
+      "lang": "Go",
+      "today": "23"
+    },
     {
       "rep": "RinDig/icm-architect",
       "lang": "Python",
-      "today": "1,293"
+      "today": "1,709"
     },
     {
-      "rep": "Niko1221/Strata",
-      "lang": "C++",
-      "today": "2,852"
+      "rep": "ruvnet/ruflo",
+      "lang": "TypeScript",
+      "today": "129"
     },
     {
-      "rep": "bitcoin/bitcoin",
-      "lang": "C++",
-      "today": "573"
+      "rep": "prettier/prettier",
+      "lang": "JavaScript",
+      "today": "19"
+    },
+    {
+      "rep": "fluxcd/flux2",
+      "lang": "Go",
+      "today": "13"
+    },
+    {
+      "rep": "rohitg00/ai-engineering-from-scratch",
+      "lang": "Python",
+      "today": "219"
     },
     {
       "rep": "thesysdev/openui",
       "lang": "TypeScript",
-      "today": "1,306"
+      "today": "1,187"
     },
     {
-      "rep": "Infisical/infisical",
-      "lang": "TypeScript",
-      "today": "582"
+      "rep": "elastic/elasticsearch",
+      "lang": "Java",
+      "today": "18"
     },
     {
-      "rep": "jesdga95/basalt",
-      "lang": "C++",
-      "today": "523"
+      "rep": "nodejs/node",
+      "lang": "JavaScript",
+      "today": "45"
     },
     {
       "rep": "magnitudedev/magnitude",
       "lang": "Rust",
-      "today": "1,026"
-    },
-    {
-      "rep": "unslothai/unsloth",
-      "lang": "Python",
-      "today": "483"
-    },
-    {
-      "rep": "jundot/omlx",
-      "lang": "Python",
-      "today": "305"
-    },
-    {
-      "rep": "lukasz-madon/awesome-remote-job",
-      "lang": "",
-      "today": "1,780"
-    },
-    {
-      "rep": "flectar/mail",
-      "lang": "Rust",
-      "today": "270"
-    },
-    {
-      "rep": "jackwener/OpenCLI",
-      "lang": "JavaScript",
-      "today": "124"
-    },
-    {
-      "rep": "ChromeDevTools/chrome-devtools-mcp",
-      "lang": "TypeScript",
-      "today": "432"
-    },
-    {
-      "rep": "avelino/awesome-go",
-      "lang": "Go",
-      "today": "219"
-    },
-    {
-      "rep": "tt-a1i/archify",
-      "lang": "JavaScript",
-      "today": "712"
+      "today": "1,409"
     },
     {
       "rep": "BitterSecurity/Decepticon",
       "lang": "Python",
-      "today": "684"
+      "today": "714"
+    },
+    {
+      "rep": "unslothai/unsloth",
+      "lang": "Python",
+      "today": "465"
+    },
+    {
+      "rep": "rancher/rancher",
+      "lang": "Go",
+      "today": "14"
+    },
+    {
+      "rep": "goharbor/harbor",
+      "lang": "Go",
+      "today": "24"
+    },
+    {
+      "rep": "zeux/meshoptimizer",
+      "lang": "C++",
+      "today": "27"
+    },
+    {
+      "rep": "jesdga95/basalt",
+      "lang": "C++",
+      "today": "618"
+    },
+    {
+      "rep": "prometheus/prometheus",
+      "lang": "Go",
+      "today": "43"
+    },
+    {
+      "rep": "grafana/loki",
+      "lang": "Go",
+      "today": "29"
+    },
+    {
+      "rep": "jackwener/OpenCLI",
+      "lang": "JavaScript",
+      "today": "575"
+    },
+    {
+      "rep": "andrewyng/openworker",
+      "lang": "Python",
+      "today": "247"
     }
   ]
 }
