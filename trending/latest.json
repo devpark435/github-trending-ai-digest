@@ -1,110 +1,65 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "list": [
     {
-      "rep": "ChromeDevTools/chrome-devtools-mcp",
-      "lang": "TypeScript",
-      "today": "398"
-    },
-    {
-      "rep": "helm/helm",
-      "lang": "Go",
-      "today": "23"
-    },
-    {
-      "rep": "RinDig/icm-architect",
+      "rep": "langbot-app/LangBot",
       "lang": "Python",
-      "today": "1,709"
-    },
-    {
-      "rep": "ruvnet/ruflo",
-      "lang": "TypeScript",
-      "today": "129"
-    },
-    {
-      "rep": "prettier/prettier",
-      "lang": "JavaScript",
-      "today": "19"
-    },
-    {
-      "rep": "fluxcd/flux2",
-      "lang": "Go",
-      "today": "13"
-    },
-    {
-      "rep": "rohitg00/ai-engineering-from-scratch",
-      "lang": "Python",
-      "today": "219"
-    },
-    {
-      "rep": "thesysdev/openui",
-      "lang": "TypeScript",
-      "today": "1,187"
-    },
-    {
-      "rep": "elastic/elasticsearch",
-      "lang": "Java",
-      "today": "18"
-    },
-    {
-      "rep": "nodejs/node",
-      "lang": "JavaScript",
-      "today": "45"
+      "today": "265"
     },
     {
       "rep": "magnitudedev/magnitude",
       "lang": "Rust",
-      "today": "1,409"
+      "today": "1,598"
     },
     {
-      "rep": "BitterSecurity/Decepticon",
-      "lang": "Python",
-      "today": "714"
-    },
-    {
-      "rep": "unslothai/unsloth",
-      "lang": "Python",
-      "today": "465"
-    },
-    {
-      "rep": "rancher/rancher",
-      "lang": "Go",
-      "today": "14"
-    },
-    {
-      "rep": "goharbor/harbor",
-      "lang": "Go",
-      "today": "24"
-    },
-    {
-      "rep": "zeux/meshoptimizer",
-      "lang": "C++",
-      "today": "27"
-    },
-    {
-      "rep": "jesdga95/basalt",
-      "lang": "C++",
-      "today": "618"
-    },
-    {
-      "rep": "prometheus/prometheus",
-      "lang": "Go",
-      "today": "43"
-    },
-    {
-      "rep": "grafana/loki",
-      "lang": "Go",
-      "today": "29"
-    },
-    {
-      "rep": "jackwener/OpenCLI",
+      "rep": "mksglu/context-mode",
       "lang": "JavaScript",
-      "today": "575"
+      "today": "114"
     },
     {
-      "rep": "andrewyng/openworker",
+      "rep": "forcedotcom/sf-skills",
       "lang": "Python",
-      "today": "247"
+      "today": "4"
+    },
+    {
+      "rep": "NousResearch/hermes-agent",
+      "lang": "Python",
+      "today": "376"
+    },
+    {
+      "rep": "hindsightai/hindsight",
+      "lang": "Python",
+      "today": "1,573"
+    },
+    {
+      "rep": "XiaomingX/ai-money-maker-handbook",
+      "lang": "CSS",
+      "today": "232"
+    },
+    {
+      "rep": "zed-industries/gpui",
+      "lang": "Rust",
+      "today": "918"
+    },
+    {
+      "rep": "koala73/worldmonitor",
+      "lang": "TypeScript",
+      "today": "104"
+    },
+    {
+      "rep": "MiniMax-AI/minimax-code",
+      "lang": "TypeScript",
+      "today": "200"
+    },
+    {
+      "rep": "elastic/elasticsearch",
+      "lang": "Java",
+      "today": "202"
+    },
+    {
+      "rep": "PurpleDoubleD/locally-uncensored",
+      "lang": "TypeScript",
+      "today": "504"
     }
   ]
 }
