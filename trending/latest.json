@@ -1,65 +1,80 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "list": [
-    {
-      "rep": "langbot-app/LangBot",
-      "lang": "Python",
-      "today": "265"
-    },
-    {
-      "rep": "magnitudedev/magnitude",
-      "lang": "Rust",
-      "today": "1,598"
-    },
     {
       "rep": "mksglu/context-mode",
       "lang": "JavaScript",
-      "today": "114"
+      "today": "469"
     },
     {
-      "rep": "forcedotcom/sf-skills",
+      "rep": "cloudflare/security-audit-skill",
+      "lang": "JavaScript",
+      "today": "453"
+    },
+    {
+      "rep": "langbot-app/LangBot",
       "lang": "Python",
-      "today": "4"
-    },
-    {
-      "rep": "NousResearch/hermes-agent",
-      "lang": "Python",
-      "today": "376"
-    },
-    {
-      "rep": "hindsightai/hindsight",
-      "lang": "Python",
-      "today": "1,573"
-    },
-    {
-      "rep": "XiaomingX/ai-money-maker-handbook",
-      "lang": "CSS",
-      "today": "232"
-    },
-    {
-      "rep": "zed-industries/gpui",
-      "lang": "Rust",
-      "today": "918"
+      "today": "1,555"
     },
     {
       "rep": "koala73/worldmonitor",
       "lang": "TypeScript",
-      "today": "104"
+      "today": "673"
+    },
+    {
+      "rep": "KKKKhazix/khazix-skills",
+      "lang": "Python",
+      "today": "175"
+    },
+    {
+      "rep": "hindsightai/hindsight",
+      "lang": "Python",
+      "today": "1,288"
+    },
+    {
+      "rep": "forcedotcom/sf-skills",
+      "lang": "Python",
+      "today": "213"
     },
     {
       "rep": "MiniMax-AI/minimax-code",
       "lang": "TypeScript",
-      "today": "200"
+      "today": "413"
     },
     {
-      "rep": "elastic/elasticsearch",
-      "lang": "Java",
-      "today": "202"
+      "rep": "MervinPraison/PraisonAI",
+      "lang": "Python",
+      "today": "24"
     },
     {
-      "rep": "PurpleDoubleD/locally-uncensored",
-      "lang": "TypeScript",
-      "today": "504"
+      "rep": "DietrichGebert/ponytail",
+      "lang": "JavaScript",
+      "today": "645"
+    },
+    {
+      "rep": "weave-os/router",
+      "lang": "Go",
+      "today": "65"
+    },
+    {
+      "rep": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "lang": "Lua",
+      "today": "12"
+    },
+    {
+      "rep": "XiaomingX/ai-money-maker-handbook",
+      "lang": "CSS",
+      "today": "1,312"
+    },
+    {
+      "rep": "zed-industries/gpui",
+      "lang": "Rust",
+      "today": "1,078"
+    },
+    {
+      "rep": "xtool-org/xtool",
+      "lang": "Swift",
+      "today": "531"
     }
   ]
 }

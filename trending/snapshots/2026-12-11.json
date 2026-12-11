@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-11",
+  "list": [
+    {
+      "rep": "mksglu/context-mode",
+      "lang": "JavaScript",
+      "today": "469"
+    },
+    {
+      "rep": "cloudflare/security-audit-skill",
+      "lang": "JavaScript",
+      "today": "453"
+    },
+    {
+      "rep": "langbot-app/LangBot",
+      "lang": "Python",
+      "today": "1,555"
+    },
+    {
+      "rep": "koala73/worldmonitor",
+      "lang": "TypeScript",
+      "today": "673"
+    },
+    {
+      "rep": "KKKKhazix/khazix-skills",
+      "lang": "Python",
+      "today": "175"
+    },
+    {
+      "rep": "hindsightai/hindsight",
+      "lang": "Python",
+      "today": "1,288"
+    },
+    {
+      "rep": "forcedotcom/sf-skills",
+      "lang": "Python",
+      "today": "213"
+    },
+    {
+      "rep": "MiniMax-AI/minimax-code",
+      "lang": "TypeScript",
+      "today": "413"
+    },
+    {
+      "rep": "MervinPraison/PraisonAI",
+      "lang": "Python",
+      "today": "24"
+    },
+    {
+      "rep": "DietrichGebert/ponytail",
+      "lang": "JavaScript",
+      "today": "645"
+    },
+    {
+      "rep": "weave-os/router",
+      "lang": "Go",
+      "today": "65"
+    },
+    {
+      "rep": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "lang": "Lua",
+      "today": "12"
+    },
+    {
+      "rep": "XiaomingX/ai-money-maker-handbook",
+      "lang": "CSS",
+      "today": "1,312"
+    },
+    {
+      "rep": "zed-industries/gpui",
+      "lang": "Rust",
+      "today": "1,078"
+    },
+    {
+      "rep": "xtool-org/xtool",
+      "lang": "Swift",
+      "today": "531"
+    }
+  ]
+}
