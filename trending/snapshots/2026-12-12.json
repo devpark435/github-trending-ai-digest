@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-12",
+  "list": [
+    {
+      "rep": "mksglu/context-mode",
+      "lang": "JavaScript",
+      "today": "1,273"
+    },
+    {
+      "rep": "zed-industries/gpui",
+      "lang": "Rust",
+      "today": "648"
+    },
+    {
+      "rep": "langbot-app/LangBot",
+      "lang": "Python",
+      "today": "926"
+    },
+    {
+      "rep": "BaaRai/ARTEX",
+      "lang": "Go",
+      "today": "1,501"
+    },
+    {
+      "rep": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "lang": "Lua",
+      "today": "108"
+    },
+    {
+      "rep": "cloudflare/security-audit-skill",
+      "lang": "JavaScript",
+      "today": "1,418"
+    },
+    {
+      "rep": "koala73/worldmonitor",
+      "lang": "TypeScript",
+      "today": "608"
+    },
+    {
+      "rep": "CopilotKit/OpenBot",
+      "lang": "TypeScript",
+      "today": "223"
+    },
+    {
+      "rep": "NousResearch/hermes-agent",
+      "lang": "Python",
+      "today": "336"
+    },
+    {
+      "rep": "DietrichGebert/ponytail",
+      "lang": "JavaScript",
+      "today": "1,110"
+    },
+    {
+      "rep": "weave-os/router",
+      "lang": "Go",
+      "today": "293"
+    },
+    {
+      "rep": "twobirdsfly/Hentai-Park",
+      "lang": "TypeScript",
+      "today": "1,638"
+    }
+  ]
+}
