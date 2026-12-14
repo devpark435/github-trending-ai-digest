@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "list": [
     {
       "rep": "mksglu/context-mode",
       "lang": "JavaScript",
-      "today": "1,274"
-    },
-    {
-      "rep": "zed-industries/gpui",
-      "lang": "Rust",
-      "today": "649"
-    },
-    {
-      "rep": "langbot-app/LangBot",
-      "lang": "Python",
-      "today": "927"
-    },
-    {
-      "rep": "BaaRai/ARTEX",
-      "lang": "Go",
-      "today": "1,090"
-    },
-    {
-      "rep": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "lang": "Lua",
-      "today": "108"
-    },
-    {
-      "rep": "cloudflare/security-audit-skill",
-      "lang": "JavaScript",
-      "today": "1,416"
-    },
-    {
-      "rep": "koala73/worldmonitor",
-      "lang": "TypeScript",
-      "today": "607"
-    },
-    {
-      "rep": "CopilotKit/OpenBot",
-      "lang": "TypeScript",
-      "today": "229"
-    },
-    {
-      "rep": "NousResearch/hermes-agent",
-      "lang": "Python",
-      "today": "342"
+      "today": "1,059"
     },
     {
       "rep": "DietrichGebert/ponytail",
       "lang": "JavaScript",
-      "today": "1,109"
+      "today": "1,316"
     },
     {
-      "rep": "weave-os/router",
-      "lang": "Go",
-      "today": "293"
+      "rep": "cloudflare/security-audit-skill",
+      "lang": "JavaScript",
+      "today": "820"
     },
     {
       "rep": "twobirdsfly/Hentai-Park",
       "lang": "TypeScript",
-      "today": "1,618"
+      "today": "1,646"
+    },
+    {
+      "rep": "koala73/worldmonitor",
+      "lang": "TypeScript",
+      "today": "604"
+    },
+    {
+      "rep": "KeygraphHQ/shannon",
+      "lang": "TypeScript",
+      "today": "83"
+    },
+    {
+      "rep": "AlexsJones/llmfit",
+      "lang": "Rust",
+      "today": "202"
+    },
+    {
+      "rep": "NousResearch/hermes-agent",
+      "lang": "Python",
+      "today": "576"
+    },
+    {
+      "rep": "shiyu-coder/Kronos",
+      "lang": "Python",
+      "today": "67"
+    },
+    {
+      "rep": "MervinPraison/PraisonAI",
+      "lang": "Python",
+      "today": "31"
+    },
+    {
+      "rep": "antoniaci/blackbird",
+      "lang": "Python",
+      "today": "67"
+    },
+    {
+      "rep": "abhinavxd/libredesk",
+      "lang": "Go",
+      "today": "134"
     }
   ]
 }
