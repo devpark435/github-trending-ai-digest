@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-16",
+  "list": [
+    {
+      "rep": "BitterSecurity/Decepticon",
+      "lang": "Python",
+      "today": "1,689"
+    },
+    {
+      "rep": "heygen-com/hyperframes",
+      "lang": "TypeScript",
+      "today": "3,188"
+    },
+    {
+      "rep": "NousResearch/hermes-agent",
+      "lang": "Python",
+      "today": "671"
+    },
+    {
+      "rep": "horizon-rust/horizon",
+      "lang": "Rust",
+      "today": "1,215"
+    },
+    {
+      "rep": "twobirdsfly/Hentai-Park",
+      "lang": "TypeScript",
+      "today": "2,655"
+    },
+    {
+      "rep": "obra/superpowers",
+      "lang": "Shell",
+      "today": "589"
+    },
+    {
+      "rep": "mksglu/context-mode",
+      "lang": "JavaScript",
+      "today": "970"
+    },
+    {
+      "rep": "shiyu-coder/Kronos",
+      "lang": "Python",
+      "today": "109"
+    },
+    {
+      "rep": "mattpocock/skills",
+      "lang": "Shell",
+      "today": "904"
+    },
+    {
+      "rep": "danieldaeschle/rusty-teams",
+      "lang": "Rust",
+      "today": "616"
+    },
+    {
+      "rep": "openai/plugins",
+      "lang": "JavaScript",
+      "today": "62"
+    }
+  ]
+}

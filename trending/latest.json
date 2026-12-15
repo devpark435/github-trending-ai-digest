@@ -1,65 +1,60 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "list": [
     {
-      "rep": "mksglu/context-mode",
-      "lang": "JavaScript",
-      "today": "1,059"
+      "rep": "BitterSecurity/Decepticon",
+      "lang": "Python",
+      "today": "1,689"
     },
     {
-      "rep": "DietrichGebert/ponytail",
-      "lang": "JavaScript",
-      "today": "1,316"
-    },
-    {
-      "rep": "cloudflare/security-audit-skill",
-      "lang": "JavaScript",
-      "today": "820"
-    },
-    {
-      "rep": "twobirdsfly/Hentai-Park",
+      "rep": "heygen-com/hyperframes",
       "lang": "TypeScript",
-      "today": "1,646"
-    },
-    {
-      "rep": "koala73/worldmonitor",
-      "lang": "TypeScript",
-      "today": "604"
-    },
-    {
-      "rep": "KeygraphHQ/shannon",
-      "lang": "TypeScript",
-      "today": "83"
-    },
-    {
-      "rep": "AlexsJones/llmfit",
-      "lang": "Rust",
-      "today": "202"
+      "today": "3,188"
     },
     {
       "rep": "NousResearch/hermes-agent",
       "lang": "Python",
-      "today": "576"
+      "today": "671"
+    },
+    {
+      "rep": "horizon-rust/horizon",
+      "lang": "Rust",
+      "today": "1,215"
+    },
+    {
+      "rep": "twobirdsfly/Hentai-Park",
+      "lang": "TypeScript",
+      "today": "2,655"
+    },
+    {
+      "rep": "obra/superpowers",
+      "lang": "Shell",
+      "today": "589"
+    },
+    {
+      "rep": "mksglu/context-mode",
+      "lang": "JavaScript",
+      "today": "970"
     },
     {
       "rep": "shiyu-coder/Kronos",
       "lang": "Python",
-      "today": "67"
+      "today": "109"
     },
     {
-      "rep": "MervinPraison/PraisonAI",
-      "lang": "Python",
-      "today": "31"
+      "rep": "mattpocock/skills",
+      "lang": "Shell",
+      "today": "904"
     },
     {
-      "rep": "antoniaci/blackbird",
-      "lang": "Python",
-      "today": "67"
+      "rep": "danieldaeschle/rusty-teams",
+      "lang": "Rust",
+      "today": "616"
     },
     {
-      "rep": "abhinavxd/libredesk",
-      "lang": "Go",
-      "today": "134"
+      "rep": "openai/plugins",
+      "lang": "JavaScript",
+      "today": "62"
     }
   ]
 }
