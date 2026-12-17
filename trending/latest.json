@@ -1,60 +1,65 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "list": [
     {
-      "rep": "BitterSecurity/Decepticon",
-      "lang": "Python",
-      "today": "1,685"
-    },
-    {
-      "rep": "heygen-com/hyperframes",
-      "lang": "TypeScript",
-      "today": "3,193"
-    },
-    {
-      "rep": "NousResearch/hermes-agent",
-      "lang": "Python",
-      "today": "672"
-    },
-    {
-      "rep": "horizon-rust/horizon",
-      "lang": "Rust",
-      "today": "1,216"
-    },
-    {
-      "rep": "twobirdsfly/Hentai-Park",
-      "lang": "TypeScript",
-      "today": "2,654"
-    },
-    {
-      "rep": "obra/superpowers",
-      "lang": "Shell",
-      "today": "588"
-    },
-    {
-      "rep": "mksglu/context-mode",
+      "rep": "openai/plugins",
       "lang": "JavaScript",
-      "today": "968"
-    },
-    {
-      "rep": "shiyu-coder/Kronos",
-      "lang": "Python",
-      "today": "76"
-    },
-    {
-      "rep": "mattpocock/skills",
-      "lang": "Shell",
-      "today": "953"
+      "today": "620"
     },
     {
       "rep": "danieldaeschle/rusty-teams",
       "lang": "Rust",
-      "today": "621"
+      "today": "825"
     },
     {
-      "rep": "openai/plugins",
-      "lang": "JavaScript",
-      "today": "106"
+      "rep": "heygen-com/hyperframes",
+      "lang": "TypeScript",
+      "today": "2,118"
+    },
+    {
+      "rep": "shanraisshan/claude-code-best-practice",
+      "lang": "HTML",
+      "today": "753"
+    },
+    {
+      "rep": "mattpocock/skills",
+      "lang": "Shell",
+      "today": "1,313"
+    },
+    {
+      "rep": "BitterSecurity/Decepticon",
+      "lang": "Python",
+      "today": "2,614"
+    },
+    {
+      "rep": "Zaneris/passenger",
+      "lang": "C#",
+      "today": "523"
+    },
+    {
+      "rep": "horizon-rust/horizon",
+      "lang": "Rust",
+      "today": "1,040"
+    },
+    {
+      "rep": "jamwithai/production-agentic-rag-course",
+      "lang": "Python",
+      "today": "173"
+    },
+    {
+      "rep": "vllm-project/vllm-ascend",
+      "lang": "Python",
+      "today": "6"
+    },
+    {
+      "rep": "aquasecurity/trivy",
+      "lang": "Go",
+      "today": "48"
+    },
+    {
+      "rep": "gofiber/fiber",
+      "lang": "Go",
+      "today": "33"
     }
   ]
 }
