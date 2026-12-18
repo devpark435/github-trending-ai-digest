@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-18",
+  "list": [
+    {
+      "rep": "openai/plugins",
+      "lang": "JavaScript",
+      "today": "1,248"
+    },
+    {
+      "rep": "mattpocock/skills",
+      "lang": "Shell",
+      "today": "1,347"
+    },
+    {
+      "rep": "shanraisshan/claude-code-best-practice",
+      "lang": "HTML",
+      "today": "1,265"
+    },
+    {
+      "rep": "google-gemini/gemini-skills",
+      "lang": "Python",
+      "today": "265"
+    },
+    {
+      "rep": "danieldaeschle/rusty-teams",
+      "lang": "Rust",
+      "today": "670"
+    },
+    {
+      "rep": "gofiber/fiber",
+      "lang": "Go",
+      "today": "385"
+    },
+    {
+      "rep": "commaai/openpilot",
+      "lang": "Python",
+      "today": "218"
+    },
+    {
+      "rep": "aquasecurity/trivy",
+      "lang": "Go",
+      "today": "369"
+    },
+    {
+      "rep": "Zaneris/passenger",
+      "lang": "C#",
+      "today": "386"
+    },
+    {
+      "rep": "BitterSecurity/Decepticon",
+      "lang": "Python",
+      "today": "1,419"
+    },
+    {
+      "rep": "obra/superpowers",
+      "lang": "Shell",
+      "today": "571"
+    }
+  ]
+}
