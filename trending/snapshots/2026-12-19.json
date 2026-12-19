@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-19",
+  "list": [
+    {
+      "rep": "mattpocock/skills",
+      "lang": "Shell",
+      "today": "1,243"
+    },
+    {
+      "rep": "Leonxlnx/cinetic",
+      "lang": "TypeScript",
+      "today": "677"
+    },
+    {
+      "rep": "openai/plugins",
+      "lang": "JavaScript",
+      "today": "1,136"
+    },
+    {
+      "rep": "php/php-src",
+      "lang": "C",
+      "today": "24"
+    },
+    {
+      "rep": "google-gemini/gemini-skills",
+      "lang": "Python",
+      "today": "718"
+    },
+    {
+      "rep": "commaai/openpilot",
+      "lang": "Python",
+      "today": "719"
+    },
+    {
+      "rep": "shanraisshan/claude-code-best-practice",
+      "lang": "HTML",
+      "today": "1,184"
+    },
+    {
+      "rep": "obra/superpowers",
+      "lang": "Shell",
+      "today": "712"
+    },
+    {
+      "rep": "unitycatalog/unitycatalog",
+      "lang": "Java",
+      "today": "68"
+    },
+    {
+      "rep": "fastrepl/anarlog",
+      "lang": "Rust",
+      "today": "24"
+    },
+    {
+      "rep": "aquasecurity/trivy",
+      "lang": "Go",
+      "today": "323"
+    },
+    {
+      "rep": "vllm-project/vllm-ascend",
+      "lang": "Python",
+      "today": "22"
+    },
+    {
+      "rep": "NVIDIA/physicsnemo",
+      "lang": "Python",
+      "today": "38"
+    }
+  ]
+}
