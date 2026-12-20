@@ -1,70 +1,75 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "list": [
     {
-      "rep": "mattpocock/skills",
-      "lang": "Shell",
-      "today": "1,243"
+      "rep": "google/GNM",
+      "lang": "Python",
+      "today": "351"
     },
     {
       "rep": "Leonxlnx/cinetic",
       "lang": "TypeScript",
-      "today": "677"
+      "today": "1,319"
     },
     {
-      "rep": "openai/plugins",
-      "lang": "JavaScript",
-      "today": "1,136"
-    },
-    {
-      "rep": "php/php-src",
-      "lang": "C",
-      "today": "24"
-    },
-    {
-      "rep": "google-gemini/gemini-skills",
+      "rep": "sickn33/agentic-awesome-skills",
       "lang": "Python",
-      "today": "718"
+      "today": "91"
+    },
+    {
+      "rep": "HiveForensics-AI/knolo-core",
+      "lang": "JavaScript",
+      "today": "21"
+    },
+    {
+      "rep": "mattpocock/skills",
+      "lang": "Shell",
+      "today": "1,170"
     },
     {
       "rep": "commaai/openpilot",
       "lang": "Python",
-      "today": "719"
-    },
-    {
-      "rep": "shanraisshan/claude-code-best-practice",
-      "lang": "HTML",
-      "today": "1,184"
-    },
-    {
-      "rep": "obra/superpowers",
-      "lang": "Shell",
-      "today": "712"
-    },
-    {
-      "rep": "unitycatalog/unitycatalog",
-      "lang": "Java",
-      "today": "68"
+      "today": "382"
     },
     {
       "rep": "fastrepl/anarlog",
       "lang": "Rust",
-      "today": "24"
-    },
-    {
-      "rep": "aquasecurity/trivy",
-      "lang": "Go",
-      "today": "323"
-    },
-    {
-      "rep": "vllm-project/vllm-ascend",
-      "lang": "Python",
-      "today": "22"
+      "today": "595"
     },
     {
       "rep": "NVIDIA/physicsnemo",
       "lang": "Python",
-      "today": "38"
+      "today": "304"
+    },
+    {
+      "rep": "antirez/ds4",
+      "lang": "C",
+      "today": "77"
+    },
+    {
+      "rep": "0x4m4/hexstrike-ai",
+      "lang": "Python",
+      "today": "299"
+    },
+    {
+      "rep": "seemoo-lab/openhaystack",
+      "lang": "Swift",
+      "today": "128"
+    },
+    {
+      "rep": "immich-app/immich",
+      "lang": "TypeScript",
+      "today": "165"
+    },
+    {
+      "rep": "google-gemini/gemini-skills",
+      "lang": "Python",
+      "today": "464"
+    },
+    {
+      "rep": "HKUDS/Vibe-Trading",
+      "lang": "Python",
+      "today": "78"
     }
   ]
 }
