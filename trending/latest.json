@@ -1,75 +1,75 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "list": [
     {
       "rep": "google/GNM",
       "lang": "Python",
-      "today": "351"
-    },
-    {
-      "rep": "Leonxlnx/cinetic",
-      "lang": "TypeScript",
-      "today": "1,319"
-    },
-    {
-      "rep": "sickn33/agentic-awesome-skills",
-      "lang": "Python",
-      "today": "91"
+      "today": "1,240"
     },
     {
       "rep": "HiveForensics-AI/knolo-core",
       "lang": "JavaScript",
-      "today": "21"
+      "today": "327"
     },
     {
-      "rep": "mattpocock/skills",
-      "lang": "Shell",
-      "today": "1,170"
+      "rep": "Leonxlnx/cinetic",
+      "lang": "TypeScript",
+      "today": "1,369"
     },
     {
-      "rep": "commaai/openpilot",
-      "lang": "Python",
-      "today": "382"
+      "rep": "ag-ui-protocol/ag-ui",
+      "lang": "TypeScript",
+      "today": "57"
     },
     {
-      "rep": "fastrepl/anarlog",
+      "rep": "1jehuang/jcode",
       "lang": "Rust",
-      "today": "595"
-    },
-    {
-      "rep": "NVIDIA/physicsnemo",
-      "lang": "Python",
-      "today": "304"
+      "today": "180"
     },
     {
       "rep": "antirez/ds4",
       "lang": "C",
-      "today": "77"
+      "today": "202"
     },
     {
-      "rep": "0x4m4/hexstrike-ai",
+      "rep": "sickn33/agentic-awesome-skills",
       "lang": "Python",
-      "today": "299"
+      "today": "613"
     },
     {
-      "rep": "seemoo-lab/openhaystack",
-      "lang": "Swift",
-      "today": "128"
+      "rep": "google-research/harness2",
+      "lang": "Python",
+      "today": "352"
+    },
+    {
+      "rep": "SnailSploit/Claude-Red",
+      "lang": "Python",
+      "today": "188"
+    },
+    {
+      "rep": "fastrepl/anarlog",
+      "lang": "Rust",
+      "today": "533"
     },
     {
       "rep": "immich-app/immich",
       "lang": "TypeScript",
-      "today": "165"
+      "today": "682"
     },
     {
-      "rep": "google-gemini/gemini-skills",
-      "lang": "Python",
-      "today": "464"
+      "rep": "openhackai/OpenHack",
+      "lang": "TypeScript",
+      "today": "511"
     },
     {
-      "rep": "HKUDS/Vibe-Trading",
+      "rep": "ZigZagBoi1/V14.00-v14.23-Research",
+      "lang": "Assembly",
+      "today": "42"
+    },
+    {
+      "rep": "debpalash/VoiceStudio",
       "lang": "Python",
-      "today": "78"
+      "today": "659"
     }
   ]
 }
