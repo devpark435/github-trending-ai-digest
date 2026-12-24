@@ -1,110 +1,120 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "list": [
     {
-      "rep": "NVIDIA/NOCA",
+      "rep": "mlflow/mlflow",
       "lang": "Python",
-      "today": "2,518"
+      "today": "14"
     },
     {
-      "rep": "google/GNM",
+      "rep": "pydantic/pydantic",
       "lang": "Python",
-      "today": "2,312"
+      "today": "34"
     },
     {
-      "rep": "deepseek-ai/3FS",
-      "lang": "C++",
-      "today": "568"
+      "rep": "apache/kafka",
+      "lang": "Java",
+      "today": "17"
     },
     {
-      "rep": "kalil0321/reverse-api-engineer",
-      "lang": "Python",
-      "today": "324"
-    },
-    {
-      "rep": "google/skills",
-      "lang": "Python",
-      "today": "117"
-    },
-    {
-      "rep": "sickn33/agentic-awesome-skills",
-      "lang": "Python",
-      "today": "828"
-    },
-    {
-      "rep": "HKUDS/Vibe-Trading",
-      "lang": "Python",
-      "today": "838"
-    },
-    {
-      "rep": "NVIDIA/garak",
-      "lang": "Python",
-      "today": "1,025"
-    },
-    {
-      "rep": "google-research/harness2",
-      "lang": "Python",
-      "today": "510"
-    },
-    {
-      "rep": "alibaba/open-code-review",
-      "lang": "Go",
-      "today": "63"
-    },
-    {
-      "rep": "openhackai/OpenHack",
+      "rep": "solidjs/solid",
       "lang": "TypeScript",
-      "today": "1,089"
+      "today": ""
     },
     {
-      "rep": "MengTo/Skills",
-      "lang": "HTML",
-      "today": "920"
-    },
-    {
-      "rep": "1jehuang/jcode",
-      "lang": "Rust",
-      "today": "338"
-    },
-    {
-      "rep": "twbs/bootstrap",
+      "rep": "sveltejs/svelte",
       "lang": "JavaScript",
-      "today": "22"
+      "today": "24"
+    },
+    {
+      "rep": "golang/go",
+      "lang": "Go",
+      "today": "45"
+    },
+    {
+      "rep": "dmlc/xgboost",
+      "lang": "C++",
+      "today": "5"
+    },
+    {
+      "rep": "vllm-project/vllm",
+      "lang": "Python",
+      "today": "55"
+    },
+    {
+      "rep": "n8n-io/n8n",
+      "lang": "TypeScript",
+      "today": "139"
+    },
+    {
+      "rep": "electron/electron",
+      "lang": "C++",
+      "today": "17"
+    },
+    {
+      "rep": "eslint/eslint",
+      "lang": "JavaScript",
+      "today": "4"
+    },
+    {
+      "rep": "ruvnet/RuView",
+      "lang": "Rust",
+      "today": "649"
+    },
+    {
+      "rep": "gohugoio/hugo",
+      "lang": "Go",
+      "today": "14"
     },
     {
       "rep": "nextlevelbuilder/ui-ux-pro-max-skill",
       "lang": "Python",
-      "today": "432"
+      "today": "1,249"
     },
     {
-      "rep": "fastrepl/anarlog",
-      "lang": "Rust",
-      "today": "802"
+      "rep": "mongodb/mongo",
+      "lang": "C++",
+      "today": "7"
+    },
+    {
+      "rep": "keycloak/keycloak",
+      "lang": "Java",
+      "today": "23"
+    },
+    {
+      "rep": "kalil0321/reverse-api-engineer",
+      "lang": "Python",
+      "today": "851"
+    },
+    {
+      "rep": "NVIDIA/NOCA",
+      "lang": "Python",
+      "today": "2,957"
     },
     {
       "rep": "earendil-works/pi",
       "lang": "TypeScript",
-      "today": "321"
+      "today": "526"
     },
     {
-      "rep": "Jakubantalik/transitions.dev",
-      "lang": "HTML",
-      "today": "127"
-    },
-    {
-      "rep": "vitejs/vite",
+      "rep": "appwrite/appwrite",
       "lang": "TypeScript",
-      "today": "42"
+      "today": "34"
     },
     {
-      "rep": "Leonxlnx/cinetic",
-      "lang": "TypeScript",
-      "today": "1,949"
+      "rep": "alibaba/open-code-review",
+      "lang": "Go",
+      "today": "414"
     },
     {
-      "rep": "hacksider/Deep-Live-Cam",
-      "lang": "Python",
-      "today": "417"
+      "rep": "mrdoob/three.js",
+      "lang": "JavaScript",
+      "today": "150"
+    },
+    {
+      "rep": "evanw/esbuild",
+      "lang": "Go",
+      "today": "4"
     }
   ]
 }
