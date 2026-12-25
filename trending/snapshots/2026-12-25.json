@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-25",
+  "list": [
+    {
+      "rep": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "lang": "Python",
+      "today": "1,251"
+    },
+    {
+      "rep": "google-gemini/demolab",
+      "lang": "JavaScript",
+      "today": "560"
+    },
+    {
+      "rep": "google/skills",
+      "lang": "Python",
+      "today": "267"
+    },
+    {
+      "rep": "NVIDIA/NOCA",
+      "lang": "Python",
+      "today": "1,669"
+    },
+    {
+      "rep": "earendil-works/pi",
+      "lang": "TypeScript",
+      "today": "422"
+    },
+    {
+      "rep": "stablyai/orca",
+      "lang": "TypeScript",
+      "today": "3,035"
+    },
+    {
+      "rep": "kalil0321/reverse-api-engineer",
+      "lang": "Python",
+      "today": "986"
+    },
+    {
+      "rep": "f/prompts.chat",
+      "lang": "MDX",
+      "today": "127"
+    },
+    {
+      "rep": "hacksider/Deep-Live-Cam",
+      "lang": "Python",
+      "today": "450"
+    },
+    {
+      "rep": "alibaba/open-code-review",
+      "lang": "Go",
+      "today": "444"
+    },
+    {
+      "rep": "BerriAI/litellm",
+      "lang": "Python",
+      "today": "75"
+    },
+    {
+      "rep": "fastrepl/anarlog",
+      "lang": "Rust",
+      "today": "373"
+    },
+    {
+      "rep": "anthropics/skills",
+      "lang": "Python",
+      "today": "414"
+    },
+    {
+      "rep": "pingdotgg/t3code",
+      "lang": "TypeScript",
+      "today": "1,051"
+    },
+    {
+      "rep": "anthropics/sandbox-runtime",
+      "lang": "TypeScript",
+      "today": "435"
+    },
+    {
+      "rep": "pydantic/monty",
+      "lang": "Rust",
+      "today": "118"
+    },
+    {
+      "rep": "Thysrael/Horizon",
+      "lang": "Python",
+      "today": "361"
+    },
+    {
+      "rep": "x119/OpenIHU",
+      "lang": "Python",
+      "today": "37"
+    }
+  ]
+}
