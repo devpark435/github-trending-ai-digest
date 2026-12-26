@@ -1,95 +1,80 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "list": [
     {
-      "rep": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "rep": "Thysrael/Horizon",
       "lang": "Python",
-      "today": "1,251"
+      "today": "950"
+    },
+    {
+      "rep": "ccch1mneyyy/dsh-Go",
+      "lang": "Dart",
+      "today": "2,375"
     },
     {
       "rep": "google-gemini/demolab",
       "lang": "JavaScript",
-      "today": "560"
-    },
-    {
-      "rep": "google/skills",
-      "lang": "Python",
-      "today": "267"
-    },
-    {
-      "rep": "NVIDIA/NOCA",
-      "lang": "Python",
-      "today": "1,669"
-    },
-    {
-      "rep": "earendil-works/pi",
-      "lang": "TypeScript",
-      "today": "422"
-    },
-    {
-      "rep": "stablyai/orca",
-      "lang": "TypeScript",
-      "today": "3,035"
-    },
-    {
-      "rep": "kalil0321/reverse-api-engineer",
-      "lang": "Python",
-      "today": "986"
-    },
-    {
-      "rep": "f/prompts.chat",
-      "lang": "MDX",
-      "today": "127"
-    },
-    {
-      "rep": "hacksider/Deep-Live-Cam",
-      "lang": "Python",
-      "today": "450"
+      "today": "870"
     },
     {
       "rep": "alibaba/open-code-review",
       "lang": "Go",
-      "today": "444"
+      "today": "469"
     },
     {
-      "rep": "BerriAI/litellm",
+      "rep": "mlflow/mlflow",
       "lang": "Python",
-      "today": "75"
+      "today": "69"
     },
     {
-      "rep": "fastrepl/anarlog",
-      "lang": "Rust",
-      "today": "373"
-    },
-    {
-      "rep": "anthropics/skills",
+      "rep": "nextlevelbuilder/ui-ux-pro-max-skill",
       "lang": "Python",
-      "today": "414"
+      "today": "1,962"
     },
     {
-      "rep": "pingdotgg/t3code",
-      "lang": "TypeScript",
-      "today": "1,051"
+      "rep": "kalil0321/reverse-api-engineer",
+      "lang": "Python",
+      "today": "1,504"
     },
     {
-      "rep": "anthropics/sandbox-runtime",
+      "rep": "Gamer92000/echo-dot-assist",
+      "lang": "C",
+      "today": "281"
+    },
+    {
+      "rep": "ccch1mneyyy/dsh-TUI",
       "lang": "TypeScript",
-      "today": "435"
+      "today": "83"
     },
     {
       "rep": "pydantic/monty",
       "lang": "Rust",
-      "today": "118"
+      "today": "294"
     },
     {
-      "rep": "Thysrael/Horizon",
-      "lang": "Python",
-      "today": "361"
+      "rep": "armanlife/arman-vpn-client",
+      "lang": "Go",
+      "today": "340"
     },
     {
-      "rep": "x119/OpenIHU",
+      "rep": "thesysdev/openui",
+      "lang": "TypeScript",
+      "today": "354"
+    },
+    {
+      "rep": "BerriAI/litellm",
       "lang": "Python",
-      "today": "37"
+      "today": "271"
+    },
+    {
+      "rep": "0x0funky/agent-sprite-forge",
+      "lang": "Python",
+      "today": "142"
+    },
+    {
+      "rep": "pingdotgg/t3code",
+      "lang": "TypeScript",
+      "today": "1,281"
     }
   ]
 }
