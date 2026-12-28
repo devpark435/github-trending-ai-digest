@@ -1,80 +1,70 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "list": [
     {
       "rep": "Thysrael/Horizon",
       "lang": "Python",
-      "today": "1,276"
+      "today": "1,579"
     },
     {
       "rep": "0x0funky/agent-sprite-forge",
       "lang": "Python",
-      "today": "512"
+      "today": "770"
     },
     {
-      "rep": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "rep": "Panniantong/Agent-Reach",
       "lang": "Python",
-      "today": "1,299"
-    },
-    {
-      "rep": "google/or-tools",
-      "lang": "C++",
-      "today": "207"
-    },
-    {
-      "rep": "kalil0321/reverse-api-engineer",
-      "lang": "Python",
-      "today": "1,380"
-    },
-    {
-      "rep": "anthropics/claude-code-action",
-      "lang": "TypeScript",
-      "today": "253"
-    },
-    {
-      "rep": "thesysdev/openui",
-      "lang": "TypeScript",
-      "today": "938"
-    },
-    {
-      "rep": "alibaba/open-code-review",
-      "lang": "Go",
-      "today": "433"
-    },
-    {
-      "rep": "google-gemini/demolab",
-      "lang": "JavaScript",
-      "today": "740"
-    },
-    {
-      "rep": "future-agi/future-agi",
-      "lang": "Python",
-      "today": "906"
+      "today": "1,913"
     },
     {
       "rep": "sergebulaev/linkedin-skills",
       "lang": "Python",
-      "today": "71"
+      "today": "675"
     },
     {
-      "rep": "meta/astryx",
-      "lang": "TypeScript",
-      "today": "183"
-    },
-    {
-      "rep": "RxinnotRstar/Rxinns-video-museum",
-      "lang": "JavaScript",
-      "today": "930"
+      "rep": "google/or-tools",
+      "lang": "C++",
+      "today": "649"
     },
     {
       "rep": "opendatalab/MinerU",
       "lang": "Python",
-      "today": "71"
+      "today": "963"
+    },
+    {
+      "rep": "google-gemini/demolab",
+      "lang": "JavaScript",
+      "today": "504"
+    },
+    {
+      "rep": "openai/whisper",
+      "lang": "Python",
+      "today": "204"
+    },
+    {
+      "rep": "yushui2022/Moltskin-Browser",
+      "lang": "Python",
+      "today": "227"
+    },
+    {
+      "rep": "HeyPuter/everything",
+      "lang": "JavaScript",
+      "today": "1,529"
     },
     {
       "rep": "agegr/pi-web",
       "lang": "TypeScript",
-      "today": "157"
+      "today": "200"
+    },
+    {
+      "rep": "lusor-ai/lusor",
+      "lang": "TypeScript",
+      "today": "58"
+    },
+    {
+      "rep": "NVIDIA/warp",
+      "lang": "Python",
+      "today": "230"
     }
   ]
 }
