@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-29",
+  "list": [
+    {
+      "rep": "0x0funky/agent-sprite-forge",
+      "lang": "Python",
+      "today": "1,492"
+    },
+    {
+      "rep": "Thysrael/Horizon",
+      "lang": "Python",
+      "today": "1,853"
+    },
+    {
+      "rep": "thisnick/agent-wechat",
+      "lang": "Rust",
+      "today": "841"
+    },
+    {
+      "rep": "BitterSecurity/Decepticon",
+      "lang": "Python",
+      "today": "1,546"
+    },
+    {
+      "rep": "NVIDIA/warp",
+      "lang": "Python",
+      "today": "680"
+    },
+    {
+      "rep": "lusor-ai/lusor",
+      "lang": "TypeScript",
+      "today": "920"
+    },
+    {
+      "rep": "google/or-tools",
+      "lang": "C++",
+      "today": "605"
+    },
+    {
+      "rep": "yushui2022/Moltskin-Browser",
+      "lang": "Python",
+      "today": "532"
+    },
+    {
+      "rep": "Panniantong/Agent-Reach",
+      "lang": "Python",
+      "today": "2,232"
+    },
+    {
+      "rep": "opendatalab/MinerU",
+      "lang": "Python",
+      "today": "1,071"
+    },
+    {
+      "rep": "sergebulaev/linkedin-skills",
+      "lang": "Python",
+      "today": "910"
+    }
+  ]
+}

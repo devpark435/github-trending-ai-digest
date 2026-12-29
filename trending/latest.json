@@ -1,70 +1,60 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "list": [
-    {
-      "rep": "Thysrael/Horizon",
-      "lang": "Python",
-      "today": "1,579"
-    },
     {
       "rep": "0x0funky/agent-sprite-forge",
       "lang": "Python",
-      "today": "770"
+      "today": "1,492"
     },
     {
-      "rep": "Panniantong/Agent-Reach",
+      "rep": "Thysrael/Horizon",
       "lang": "Python",
-      "today": "1,913"
+      "today": "1,853"
     },
     {
-      "rep": "sergebulaev/linkedin-skills",
+      "rep": "thisnick/agent-wechat",
+      "lang": "Rust",
+      "today": "841"
+    },
+    {
+      "rep": "BitterSecurity/Decepticon",
       "lang": "Python",
-      "today": "675"
-    },
-    {
-      "rep": "google/or-tools",
-      "lang": "C++",
-      "today": "649"
-    },
-    {
-      "rep": "opendatalab/MinerU",
-      "lang": "Python",
-      "today": "963"
-    },
-    {
-      "rep": "google-gemini/demolab",
-      "lang": "JavaScript",
-      "today": "504"
-    },
-    {
-      "rep": "openai/whisper",
-      "lang": "Python",
-      "today": "204"
-    },
-    {
-      "rep": "yushui2022/Moltskin-Browser",
-      "lang": "Python",
-      "today": "227"
-    },
-    {
-      "rep": "HeyPuter/everything",
-      "lang": "JavaScript",
-      "today": "1,529"
-    },
-    {
-      "rep": "agegr/pi-web",
-      "lang": "TypeScript",
-      "today": "200"
-    },
-    {
-      "rep": "lusor-ai/lusor",
-      "lang": "TypeScript",
-      "today": "58"
+      "today": "1,546"
     },
     {
       "rep": "NVIDIA/warp",
       "lang": "Python",
-      "today": "230"
+      "today": "680"
+    },
+    {
+      "rep": "lusor-ai/lusor",
+      "lang": "TypeScript",
+      "today": "920"
+    },
+    {
+      "rep": "google/or-tools",
+      "lang": "C++",
+      "today": "605"
+    },
+    {
+      "rep": "yushui2022/Moltskin-Browser",
+      "lang": "Python",
+      "today": "532"
+    },
+    {
+      "rep": "Panniantong/Agent-Reach",
+      "lang": "Python",
+      "today": "2,232"
+    },
+    {
+      "rep": "opendatalab/MinerU",
+      "lang": "Python",
+      "today": "1,071"
+    },
+    {
+      "rep": "sergebulaev/linkedin-skills",
+      "lang": "Python",
+      "today": "910"
     }
   ]
 }
