@@ -1,60 +1,60 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "list": [
     {
       "rep": "0x0funky/agent-sprite-forge",
       "lang": "Python",
-      "today": "1,492"
-    },
-    {
-      "rep": "Thysrael/Horizon",
-      "lang": "Python",
-      "today": "1,853"
-    },
-    {
-      "rep": "thisnick/agent-wechat",
-      "lang": "Rust",
-      "today": "841"
+      "today": "2,086"
     },
     {
       "rep": "BitterSecurity/Decepticon",
       "lang": "Python",
-      "today": "1,546"
+      "today": "2,508"
     },
     {
-      "rep": "NVIDIA/warp",
+      "rep": "Thysrael/Horizon",
       "lang": "Python",
-      "today": "680"
+      "today": "1,197"
     },
     {
-      "rep": "lusor-ai/lusor",
+      "rep": "thisnick/agent-wechat",
+      "lang": "Rust",
+      "today": "1,877"
+    },
+    {
+      "rep": "shinyobjectz/raea",
       "lang": "TypeScript",
-      "today": "920"
+      "today": "295"
     },
     {
-      "rep": "google/or-tools",
-      "lang": "C++",
-      "today": "605"
-    },
-    {
-      "rep": "yushui2022/Moltskin-Browser",
-      "lang": "Python",
-      "today": "532"
+      "rep": "infiniflow/ragflow",
+      "lang": "Go",
+      "today": "280"
     },
     {
       "rep": "Panniantong/Agent-Reach",
       "lang": "Python",
-      "today": "2,232"
+      "today": "1,676"
     },
     {
-      "rep": "opendatalab/MinerU",
-      "lang": "Python",
-      "today": "1,071"
+      "rep": "mattpocock/skills",
+      "lang": "Shell",
+      "today": "1,134"
     },
     {
-      "rep": "sergebulaev/linkedin-skills",
+      "rep": "pbakaus/impeccable",
+      "lang": "Rust",
+      "today": "561"
+    },
+    {
+      "rep": "HeyPuter/everything",
+      "lang": "JavaScript",
+      "today": "692"
+    },
+    {
+      "rep": "NousResearch/hermes-agent",
       "lang": "Python",
-      "today": "910"
+      "today": "390"
     }
   ]
 }

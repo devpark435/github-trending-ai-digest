@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-30",
+  "list": [
+    {
+      "rep": "0x0funky/agent-sprite-forge",
+      "lang": "Python",
+      "today": "2,086"
+    },
+    {
+      "rep": "BitterSecurity/Decepticon",
+      "lang": "Python",
+      "today": "2,508"
+    },
+    {
+      "rep": "Thysrael/Horizon",
+      "lang": "Python",
+      "today": "1,197"
+    },
+    {
+      "rep": "thisnick/agent-wechat",
+      "lang": "Rust",
+      "today": "1,877"
+    },
+    {
+      "rep": "shinyobjectz/raea",
+      "lang": "TypeScript",
+      "today": "295"
+    },
+    {
+      "rep": "infiniflow/ragflow",
+      "lang": "Go",
+      "today": "280"
+    },
+    {
+      "rep": "Panniantong/Agent-Reach",
+      "lang": "Python",
+      "today": "1,676"
+    },
+    {
+      "rep": "mattpocock/skills",
+      "lang": "Shell",
+      "today": "1,134"
+    },
+    {
+      "rep": "pbakaus/impeccable",
+      "lang": "Rust",
+      "today": "561"
+    },
+    {
+      "rep": "HeyPuter/everything",
+      "lang": "JavaScript",
+      "today": "692"
+    },
+    {
+      "rep": "NousResearch/hermes-agent",
+      "lang": "Python",
+      "today": "390"
+    }
+  ]
+}
