@@ -1,60 +1,85 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "list": [
+    {
+      "rep": "cursor/plugins",
+      "lang": "TypeScript",
+      "today": "2,574"
+    },
     {
       "rep": "0x0funky/agent-sprite-forge",
       "lang": "Python",
-      "today": "2,086"
-    },
-    {
-      "rep": "BitterSecurity/Decepticon",
-      "lang": "Python",
-      "today": "2,508"
-    },
-    {
-      "rep": "Thysrael/Horizon",
-      "lang": "Python",
-      "today": "1,197"
-    },
-    {
-      "rep": "thisnick/agent-wechat",
-      "lang": "Rust",
-      "today": "1,877"
-    },
-    {
-      "rep": "shinyobjectz/raea",
-      "lang": "TypeScript",
-      "today": "295"
-    },
-    {
-      "rep": "infiniflow/ragflow",
-      "lang": "Go",
-      "today": "280"
-    },
-    {
-      "rep": "Panniantong/Agent-Reach",
-      "lang": "Python",
-      "today": "1,676"
+      "today": "2,326"
     },
     {
       "rep": "mattpocock/skills",
       "lang": "Shell",
-      "today": "1,134"
+      "today": "1,689"
+    },
+    {
+      "rep": "OpenBMB/VoxCPM",
+      "lang": "Python",
+      "today": "495"
     },
     {
       "rep": "pbakaus/impeccable",
       "lang": "Rust",
-      "today": "561"
+      "today": "1,065"
     },
     {
-      "rep": "HeyPuter/everything",
+      "rep": "BitterSecurity/Decepticon",
+      "lang": "Python",
+      "today": "2,052"
+    },
+    {
+      "rep": "infiniflow/ragflow",
+      "lang": "Go",
+      "today": "635"
+    },
+    {
+      "rep": "thisnick/agent-wechat",
+      "lang": "HTML",
+      "today": "1,024"
+    },
+    {
+      "rep": "coreyhaines31/marketingskills",
       "lang": "JavaScript",
-      "today": "692"
+      "today": "313"
+    },
+    {
+      "rep": "opendatalab/MinerU",
+      "lang": "Python",
+      "today": "403"
+    },
+    {
+      "rep": "firecrawl/firecrawl",
+      "lang": "TypeScript",
+      "today": "515"
+    },
+    {
+      "rep": "obra/superpowers",
+      "lang": "Shell",
+      "today": "541"
+    },
+    {
+      "rep": "physicsdolphin/nv-uefi-unlocker",
+      "lang": "Rust",
+      "today": "1,170"
+    },
+    {
+      "rep": "yushui2022/Moltskin-Browser",
+      "lang": "Python",
+      "today": "520"
     },
     {
       "rep": "NousResearch/hermes-agent",
       "lang": "Python",
-      "today": "390"
+      "today": "776"
+    },
+    {
+      "rep": "togg53192-cmd/jailbreaks",
+      "lang": "",
+      "today": "1,164"
     }
   ]
 }
