@@ -1,85 +1,60 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "list": [
-    {
-      "rep": "cursor/plugins",
-      "lang": "TypeScript",
-      "today": "2,574"
-    },
     {
       "rep": "0x0funky/agent-sprite-forge",
       "lang": "Python",
-      "today": "2,326"
+      "today": "1,260"
     },
     {
       "rep": "mattpocock/skills",
       "lang": "Shell",
-      "today": "1,689"
+      "today": "1,489"
     },
     {
-      "rep": "OpenBMB/VoxCPM",
-      "lang": "Python",
-      "today": "495"
-    },
-    {
-      "rep": "pbakaus/impeccable",
-      "lang": "Rust",
-      "today": "1,065"
-    },
-    {
-      "rep": "BitterSecurity/Decepticon",
-      "lang": "Python",
-      "today": "2,052"
-    },
-    {
-      "rep": "infiniflow/ragflow",
-      "lang": "Go",
-      "today": "635"
-    },
-    {
-      "rep": "thisnick/agent-wechat",
-      "lang": "HTML",
-      "today": "1,024"
-    },
-    {
-      "rep": "coreyhaines31/marketingskills",
-      "lang": "JavaScript",
-      "today": "313"
+      "rep": "KeygraphHQ/shannon",
+      "lang": "TypeScript",
+      "today": "207"
     },
     {
       "rep": "opendatalab/MinerU",
       "lang": "Python",
-      "today": "403"
+      "today": "968"
+    },
+    {
+      "rep": "soxoj/maigret",
+      "lang": "Python",
+      "today": "152"
     },
     {
       "rep": "firecrawl/firecrawl",
       "lang": "TypeScript",
-      "today": "515"
+      "today": "1,189"
     },
     {
-      "rep": "obra/superpowers",
-      "lang": "Shell",
-      "today": "541"
+      "rep": "shinyobjectz/raea",
+      "lang": "TypeScript",
+      "today": "318"
+    },
+    {
+      "rep": "hatchet-dev/hatchet",
+      "lang": "Go",
+      "today": "35"
+    },
+    {
+      "rep": "bytedance/deer-flow",
+      "lang": "Python",
+      "today": "376"
     },
     {
       "rep": "physicsdolphin/nv-uefi-unlocker",
       "lang": "Rust",
-      "today": "1,170"
+      "today": "1,774"
     },
     {
-      "rep": "yushui2022/Moltskin-Browser",
+      "rep": "OpenBMB/MiniCPM-o",
       "lang": "Python",
-      "today": "520"
-    },
-    {
-      "rep": "NousResearch/hermes-agent",
-      "lang": "Python",
-      "today": "776"
-    },
-    {
-      "rep": "togg53192-cmd/jailbreaks",
-      "lang": "",
-      "today": "1,164"
+      "today": "213"
     }
   ]
 }

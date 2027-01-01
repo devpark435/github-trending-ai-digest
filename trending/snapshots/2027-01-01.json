@@ -1,0 +1,60 @@
+{
+  "date": "2027-01-01",
+  "list": [
+    {
+      "rep": "0x0funky/agent-sprite-forge",
+      "lang": "Python",
+      "today": "1,260"
+    },
+    {
+      "rep": "mattpocock/skills",
+      "lang": "Shell",
+      "today": "1,489"
+    },
+    {
+      "rep": "KeygraphHQ/shannon",
+      "lang": "TypeScript",
+      "today": "207"
+    },
+    {
+      "rep": "opendatalab/MinerU",
+      "lang": "Python",
+      "today": "968"
+    },
+    {
+      "rep": "soxoj/maigret",
+      "lang": "Python",
+      "today": "152"
+    },
+    {
+      "rep": "firecrawl/firecrawl",
+      "lang": "TypeScript",
+      "today": "1,189"
+    },
+    {
+      "rep": "shinyobjectz/raea",
+      "lang": "TypeScript",
+      "today": "318"
+    },
+    {
+      "rep": "hatchet-dev/hatchet",
+      "lang": "Go",
+      "today": "35"
+    },
+    {
+      "rep": "bytedance/deer-flow",
+      "lang": "Python",
+      "today": "376"
+    },
+    {
+      "rep": "physicsdolphin/nv-uefi-unlocker",
+      "lang": "Rust",
+      "today": "1,774"
+    },
+    {
+      "rep": "OpenBMB/MiniCPM-o",
+      "lang": "Python",
+      "today": "213"
+    }
+  ]
+}
