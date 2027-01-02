@@ -1,0 +1,80 @@
+{
+  "date": "2027-01-02",
+  "list": [
+    {
+      "rep": "physicsdolphin/nv-uefi-unlocker",
+      "lang": "Rust",
+      "today": "1,564"
+    },
+    {
+      "rep": "mattpocock/skills",
+      "lang": "Shell",
+      "today": "1,051"
+    },
+    {
+      "rep": "firecrawl/firecrawl",
+      "lang": "TypeScript",
+      "today": "909"
+    },
+    {
+      "rep": "t8y2/motty",
+      "lang": "Go",
+      "today": "124"
+    },
+    {
+      "rep": "AlexsJones/llmfit",
+      "lang": "Rust",
+      "today": "45"
+    },
+    {
+      "rep": "OpenBMB/MiniCPM-o",
+      "lang": "Python",
+      "today": "362"
+    },
+    {
+      "rep": "KeygraphHQ/shannon",
+      "lang": "TypeScript",
+      "today": "444"
+    },
+    {
+      "rep": "soxoj/maigret",
+      "lang": "Python",
+      "today": "684"
+    },
+    {
+      "rep": "google/osv-scanner",
+      "lang": "Go",
+      "today": "144"
+    },
+    {
+      "rep": "LadybirdBrowser/ladybird",
+      "lang": "Rust",
+      "today": "161"
+    },
+    {
+      "rep": "unslothai/unsloth",
+      "lang": "Python",
+      "today": "200"
+    },
+    {
+      "rep": "huggingface/speech-to-speech",
+      "lang": "Python",
+      "today": "195"
+    },
+    {
+      "rep": "hatchet-dev/hatchet",
+      "lang": "Go",
+      "today": "309"
+    },
+    {
+      "rep": "NVIDIA/SkillEvaluator",
+      "lang": "Python",
+      "today": "177"
+    },
+    {
+      "rep": "DavidHDev/react-bits",
+      "lang": "JavaScript",
+      "today": "397"
+    }
+  ]
+}
